@@ -12,6 +12,9 @@ app.use(cors());
 
 app.use(express.json());
 
+//Task 3, Missing line of code to alloe frontend to communicate with backend
+app.use("/api", router);
+
 const PORT = process.env.PORT || 5000;
 
 const connectDB = async () => {

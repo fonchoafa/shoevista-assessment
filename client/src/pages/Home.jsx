@@ -12,6 +12,8 @@ const Home = () => {
       <div className="md:w-full md:max-w-full xs:mx-2  sm:mx-auto ">
         <div className="prose prose-2xl">
           <ShopBy title="Best Sellers" filter="bestSellers" />
+          {/* Task 1 moving top brand to best seller section */}
+          <Brands />
         </div>
         <div className="prose prose-2xl">
           <ShopBy title="Top Rated" filter="topRated" />
